@@ -1,0 +1,8 @@
+ein,name,state,tax_year,total_revenue,program_ratio,officer_comp_ratio,benford_mad,risk_score,risk_tier,flags
+88-9000101,Meridian Civic Impact Initiative,DE,2025,2450000.0,0.1203,0.5145,0.17915,100,HIGH,"Shell/pass-through profile: $2,450,000 revenue, 0 employees, 12.0% program ratio | Extreme YoY revenue spike (+1261%) | Officer compensation outlier (51.5% of expenses, z=1.28) | Shared physical address across multiple EINs | Overlapping officer across multiple EINs | Benford 1st-digit nonconformity (MAD=0.17915, chi2=1163.64)"
+88-9000102,Harbor Global Relief Foundation,DE,2025,1320000.0,0.3203,0.4766,0.01092,80,HIGH,"Low program expense ratio (32.0%) | Extreme YoY revenue spike (+326%) | Officer compensation outlier (47.7% of expenses, z=1.09) | Shared physical address across multiple EINs | Overlapping officer across multiple EINs"
+75-1000007,Red River Workforce Partners,TX,2025,1100000.0,0.5143,0.4714,0.17915,40,MEDIUM,"Officer compensation outlier (47.1% of expenses, z=1.07) | Benford 1st-digit nonconformity (MAD=0.17915, chi2=1225.95)"
+75-1000001,North Texas Literacy Alliance,TX,2025,1850000.0,0.8488,0.0727,0.02244,20,LOW,"Benford 1st-digit nonconformity (MAD=0.02244, chi2=17.58)"
+75-1000002,Metroplex Youth STEM Fund,TX,2025,940000.0,0.8202,0.1101,0.01431,0,LOW,
+75-1000003,Gulf Coast Community Health Net,TX,2025,3400000.0,0.8413,0.0587,0.01001,0,LOW,
+75-1000004,Prairie Heritage Preservation,TX,2025,620000.0,0.7899,0.121,0.01729,0,LOW,

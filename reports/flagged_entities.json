@@ -1,0 +1,129 @@
+{
+  "mode": "demo",
+  "scored_entities": [
+    {
+      "ein": "88-9000101",
+      "name": "Meridian Civic Impact Initiative",
+      "state": "DE",
+      "tax_year": 2025,
+      "total_revenue": 2450000.0,
+      "program_ratio": 0.1203,
+      "officer_comp_ratio": 0.5145,
+      "benford_mad": 0.17915,
+      "risk_score": 100,
+      "risk_tier": "HIGH",
+      "flags": [
+        "Shell/pass-through profile: $2,450,000 revenue, 0 employees, 12.0% program ratio",
+        "Extreme YoY revenue spike (+1261%)",
+        "Officer compensation outlier (51.5% of expenses, z=1.28)",
+        "Shared physical address across multiple EINs",
+        "Overlapping officer across multiple EINs",
+        "Benford 1st-digit nonconformity (MAD=0.17915, chi2=1163.64)"
+      ]
+    },
+    {
+      "ein": "88-9000102",
+      "name": "Harbor Global Relief Foundation",
+      "state": "DE",
+      "tax_year": 2025,
+      "total_revenue": 1320000.0,
+      "program_ratio": 0.3203,
+      "officer_comp_ratio": 0.4766,
+      "benford_mad": 0.01092,
+      "risk_score": 80,
+      "risk_tier": "HIGH",
+      "flags": [
+        "Low program expense ratio (32.0%)",
+        "Extreme YoY revenue spike (+326%)",
+        "Officer compensation outlier (47.7% of expenses, z=1.09)",
+        "Shared physical address across multiple EINs",
+        "Overlapping officer across multiple EINs"
+      ]
+    },
+    {
+      "ein": "75-1000007",
+      "name": "Red River Workforce Partners",
+      "state": "TX",
+      "tax_year": 2025,
+      "total_revenue": 1100000.0,
+      "program_ratio": 0.5143,
+      "officer_comp_ratio": 0.4714,
+      "benford_mad": 0.17915,
+      "risk_score": 40,
+      "risk_tier": "MEDIUM",
+      "flags": [
+        "Officer compensation outlier (47.1% of expenses, z=1.07)",
+        "Benford 1st-digit nonconformity (MAD=0.17915, chi2=1225.95)"
+      ]
+    },
+    {
+      "ein": "75-1000001",
+      "name": "North Texas Literacy Alliance",
+      "state": "TX",
+      "tax_year": 2025,
+      "total_revenue": 1850000.0,
+      "program_ratio": 0.8488,
+      "officer_comp_ratio": 0.0727,
+      "benford_mad": 0.02244,
+      "risk_score": 20,
+      "risk_tier": "LOW",
+      "flags": [
+        "Benford 1st-digit nonconformity (MAD=0.02244, chi2=17.58)"
+      ]
+    },
+    {
+      "ein": "75-1000002",
+      "name": "Metroplex Youth STEM Fund",
+      "state": "TX",
+      "tax_year": 2025,
+      "total_revenue": 940000.0,
+      "program_ratio": 0.8202,
+      "officer_comp_ratio": 0.1101,
+      "benford_mad": 0.01431,
+      "risk_score": 0,
+      "risk_tier": "LOW",
+      "flags": []
+    },
+    {
+      "ein": "75-1000003",
+      "name": "Gulf Coast Community Health Net",
+      "state": "TX",
+      "tax_year": 2025,
+      "total_revenue": 3400000.0,
+      "program_ratio": 0.8413,
+      "officer_comp_ratio": 0.0587,
+      "benford_mad": 0.01001,
+      "risk_score": 0,
+      "risk_tier": "LOW",
+      "flags": []
+    },
+    {
+      "ein": "75-1000004",
+      "name": "Prairie Heritage Preservation",
+      "state": "TX",
+      "tax_year": 2025,
+      "total_revenue": 620000.0,
+      "program_ratio": 0.7899,
+      "officer_comp_ratio": 0.121,
+      "benford_mad": 0.01729,
+      "risk_score": 0,
+      "risk_tier": "LOW",
+      "flags": []
+    }
+  ],
+  "shared_addresses": [
+    {
+      "normalized_address": "990 SUITE B HARBOR BLVD, WILMINGTON, DE 19801",
+      "entity_count": 2,
+      "entities": "88-9000101 (Meridian Civic Impact Initiative); 88-9000102 (Harbor Global Relief Foundation)"
+    }
+  ],
+  "shared_officers": [
+    {
+      "normalized_officer": "VICTOR STERLING",
+      "entity_count": 2,
+      "combined_compensation": 1850000.0,
+      "entities": "88-9000101 (Meridian Civic Impact Initiative); 88-9000102 (Harbor Global Relief Foundation)"
+    }
+  ]
+}
